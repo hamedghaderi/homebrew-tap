@@ -1,9 +1,9 @@
 cask "review" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.23.0"
-  sha256 arm:   "d058a978df5046273da582343af1120133e9d8234caff6b0fe6574dda0c69fe6",
-         intel: "2adb0d239ddbf97565e703a2e73c7865293ab8cc8ac490038d94b17d18506154"
+  version "0.24.0"
+  sha256 arm:   "b2676642456a0239490918a953071fe1a9d9cf26b06b248c511fb03b923f81c4",
+         intel: "1c0c0f3710e3cca7143cba4fb1ea7b6b2d2765f886a13253fabd67707aaef19e"
 
   url "https://github.com/hamedghaderi/review/releases/download/v#{version}/Review-mac-#{arch}.dmg"
   name "Review"
